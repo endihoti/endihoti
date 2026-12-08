@@ -18,11 +18,11 @@
 | **Workflow** | Git, GitHub, Jupyter |
 
 ## 🚀 ML engineering: serving models as APIs
-| Project | What it does | Stack |
-|---|---|---|
-| [**Titanic Survival API**](https://github.com/endihoti/titanic-survival-api) | Dockerized REST API: single and batch predictions, confidence levels, health check, Swagger docs | FastAPI · Pydantic · Docker · scikit-learn |
-| [**Titanic ML Training Pipeline**](https://github.com/endihoti/titanic-ml-training) | Feature engineering (titles, family size, age/fare groups), Random Forest training, exports model artifacts for the API | pandas · scikit-learn · joblib |
-| [**House Price Prediction API**](https://github.com/endihoti/house-price-prediction-api) | Prediction service with request validation, health and model-info endpoints | FastAPI · Pydantic · scikit-learn |
+| Project | What it does | Stack | Result |
+|---|---|---|---|
+| [**Titanic Survival API**](https://github.com/endihoti/titanic-survival-api) | Dockerized REST API: single and batch predictions, confidence levels, health check, Swagger docs | FastAPI · Pydantic · Docker · scikit-learn | Accuracy **81.6%** |
+| [**Titanic ML Training Pipeline**](https://github.com/endihoti/titanic-ml-training) | Feature engineering (titles, family size, age/fare groups), Random Forest training, exports model artifacts for the API | pandas · scikit-learn · joblib | Feeds the API above |
+| [**House Price Prediction API**](https://github.com/endihoti/house-price-prediction-api) | Dockerized prediction service with training script, request validation, health and model-info endpoints | FastAPI · Pydantic · Docker · scikit-learn | R² **0.84** vs. 0.58 baseline |
 
 ## 🤖 Machine learning & deep learning
 | Project | Problem | Result |
