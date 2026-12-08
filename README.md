@@ -17,7 +17,7 @@
 | **Visualization** | matplotlib, seaborn |
 | **Workflow** | Git, GitHub, Jupyter |
 
-## 🚀 ML engineering: models in production
+## 🚀 ML engineering: serving models as APIs
 | Project | What it does | Stack |
 |---|---|---|
 | [**Titanic Survival API**](https://github.com/endihoti/titanic-survival-api) | Dockerized REST API: single and batch predictions, confidence levels, health check, Swagger docs | FastAPI · Pydantic · Docker · scikit-learn |
