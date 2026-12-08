@@ -40,4 +40,7 @@
 | [**Movies & Shows with pandas**](https://github.com/endihoti/movies-python-basics) | Data cleaning, filtering and reusable analysis functions | — |
 
 ## 📫 Let's connect
-Open to **Machine Learning Engineer, Data Scientist and Data Analyst** roles. Reach out via GitHub.
+Open to **Machine Learning Engineer, Data Scientist and Data Analyst** roles · 📍 New York
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Endi%20Hoti-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/endi-hoti-5058a927b/)
+[![Email](https://img.shields.io/badge/Email-endi2.hoti%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:endi2.hoti@gmail.com)
